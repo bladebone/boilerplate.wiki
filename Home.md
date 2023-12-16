@@ -1,1 +1,1 @@
-Welcome to the boilerplate wiki!
+wiki home how useful this wiki feature?
